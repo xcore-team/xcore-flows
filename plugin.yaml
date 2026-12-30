@@ -21,6 +21,8 @@ requires: [auth]
 # partait jamais). Elles sont ouvertes par leurs vrais noms ; la garde est ailleurs — l'organisation de l'appel doit être celle de la
 # charge utile (`Plugin.handle`), et les droits d'un run sont ceux de son déclencheur, redemandés à xauth.
 permissions:
+  - resource: network
+    description: "Appels HTTP sortants vers les webhooks configurés par l'utilisateur"
   - resource: "register"
     actions: ["execute"]
     effect: allow
